@@ -1,8 +1,8 @@
 # Keys Locked Inside
 
-[![Entries](https://make.fun/api/badges/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/entries)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01?ref=jfeejy4f)
-[![Prize](https://make.fun/api/badges/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/prize)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01?ref=jfeejy4f)
-[![Deadline](https://make.fun/api/badges/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/deadline)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01?ref=jfeejy4f)
+[![make.fun](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01?ref=jfeejy4f)
+[![Rank](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/akhaananda27-tech/keys-locked-inside-20261230/rank.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01?ref=jfeejy4f)
+[![Reward](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/akhaananda27-tech/keys-locked-inside-20261230/reward.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01?ref=jfeejy4f)
 
 A one-sentence excuse, spoken by the keys themselves, for locking
 themselves inside. Built for the make.fun bounty
